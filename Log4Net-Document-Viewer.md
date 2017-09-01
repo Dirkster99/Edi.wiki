@@ -1,4 +1,4 @@
-Edi supports the log4net document viewer which is available from the YalvLib project here on Codeplex. This project in turn is based on the excellent Yalv! Yet another log4net viewer project. It is more than obvious that ValvLib only exists because Yalv! has made such a good effort to start with:
+Edi supports the log4net document viewer which is available from the YalvLib project on Codeplex. This project in turn is based on the excellent Yalv! Yet another log4net viewer project. It is more than obvious that ValvLib only exists because Yalv! has made such a good effort to start with:
 
 * http://yalvlib.codeplex.com/
 * http://yalv.codeplex.com/
