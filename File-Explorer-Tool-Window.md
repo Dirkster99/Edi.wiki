@@ -42,3 +42,5 @@ The list view can be used for viewing file system items with and without hidden 
 ![screenshot](https://github.com/Dirkster99/Docu/blob/master/Edi/ExplorerTool/ViewIcons.png?raw=true)
 
 The list view can be used for viewing file system items with and without icons.
+
+![Home](https://github.com/Dirkster99/Edi/)
