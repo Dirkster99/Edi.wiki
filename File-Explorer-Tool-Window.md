@@ -1,4 +1,3 @@
-# File Explorer Tool Window
 The File Explorer Tool Window integrates the document view with the file system and helps navigating and searching for files.
 
 See http://www.codeproject.com/Articles/760603/A-WPF-File-ListView-and-ComboBox-Version-II for more details.
