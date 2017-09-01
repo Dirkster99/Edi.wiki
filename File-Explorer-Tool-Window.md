@@ -43,4 +43,4 @@ The list view can be used for viewing file system items with and without hidden 
 
 The list view can be used for viewing file system items with and without icons.
 
-![Home](https://github.com/Dirkster99/Edi/blob/master/README.md)
+[Home](https://github.com/Dirkster99/Edi/blob/master/README.md)
