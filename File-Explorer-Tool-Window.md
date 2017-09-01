@@ -11,10 +11,10 @@ The File Explorer Tool Window has a Combobox path, -File ListView, and Folder Br
 
 The file explorer tool window contains a:
 
--folder combobox
--button bar
--filter list view and
--file listview with context menu
+- folder combobox
+- button bar
+- filter list view and
+- file listview with context menu
 
 ![screenshot](https://github.com/Dirkster99/Docu/blob/master/Edi/ExplorerTool/FilterDropDown.png?raw=true)
 
