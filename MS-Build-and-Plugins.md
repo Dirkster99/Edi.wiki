@@ -120,3 +120,4 @@ This section lists relevant links to understand MS Build details described on th
 
 This section lists relevant MEF links:
 - <a href="https://github.com/PrismLibrary">PrismLibrary Project</a>
+- <a href="https://github.com/PrismLibrary/Prism/blob/master/docs/WPF/04-Modules.md">Modular Application Development Using Prism Library for WPF</a>
