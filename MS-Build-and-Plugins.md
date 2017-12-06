@@ -1,4 +1,6 @@
 # Overview
+The initial build process based on MS Build is due to a contribution from <h ref="https://github.com/jasonnator">Jason</a>
+
 The file &quot;.build/Edi.targets&quot; consumes the resulting files from the Edi.sln solution and builds the final output directory structure. The final build process of the Edi.exe application ensures that:
 
 - required binary files for the Edi Application are stored in the application's target folder and
