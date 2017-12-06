@@ -1,5 +1,5 @@
 # Overview
-The initial build process based on MS Build is due to a contribution from <h ref="https://github.com/jasonnator">Jason</a>
+The initial build process based on MS Build is due to a contribution from <a href="https://github.com/jasonnator">Jason</a>
 
 The file &quot;.build/Edi.targets&quot; consumes the resulting files from the Edi.sln solution and builds the final output directory structure. The final build process of the Edi.exe application ensures that:
 
