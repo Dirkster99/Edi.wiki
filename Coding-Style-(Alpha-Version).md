@@ -33,13 +33,15 @@ to distinguish **this** from **base**, and so forth.
 # Instanciating with 'is' and 'as' Operators
 
 ## Sample for old Style
+```
 if (_ActiveDocument is MiniUmlViewModel vm)
 {
   return vm.DocumentMiniUML as MiniUML.Model.ViewModels.Document.AbstractDocumentViewModel;
 }
-
+```
 ## Sample for current Style
 
+```
 if (_ActiveDocument is MiniUmlViewModel)
 {
   MiniUmlViewModel vm = _ActiveDocument as MiniUmlViewModel;
@@ -47,6 +49,6 @@ if (_ActiveDocument is MiniUmlViewModel)
   // would be best to wrap a null if check here to ensure as was able to cast
   return vm.DocumentMiniUML as MiniUML.Model.ViewModels.Document.AbstractDocumentViewModel;
 }
+```
 
-More Details:
-https://github.com/Dirkster99/Edi/issues/22
+More Details: https://github.com/Dirkster99/Edi/issues/22
