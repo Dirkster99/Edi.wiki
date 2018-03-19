@@ -3,6 +3,13 @@
 A coding style is only acceptable, if it is applicable in .Net version 4.5.2 or earlier
 and can be implemented below < C# version 7.
 
+## ICSharpCode.AvalonEdit
+The project <a href="https://github.com/Dirkster99/Edi/tree/master/Edi/ICSharpCode.AvalonEdit">ICSharpCode.AvalonEdit</a> is a feature added fork from <a href="https://github.com/icsharpcode/AvalonEdit">icsharpcode/AvalonEdit</a>.
+
+This project should not be changed for coding styles unless you are fixing a critical bug or adding a feature.
+This project originates mainly from https://github.com/icsharpcode/AvalonEdit and should be updateable/merged
+with future developments from the original repo at a later point in time.
+
 # Expression Bodied Syntax
 
 ## Sample for old Style
