@@ -1,0 +1,52 @@
+# General Restrictions
+
+A coding style is only acceptable, if it is applicable in .Net version 4.5.2 or earlier
+and can be implemented below < C# version 7.
+
+# Expression Bodied Syntax
+
+## Sample for old Style
+```
+  public int MyField
+  {
+    get { return _MyField; }
+    set { _MyField = value; }
+  }
+```
+## Sample for current Style
+`public int MyField{ get => _MyField; set => _MyField = value; }`
+  
+# Private Fields and Properties
+
+The names of properties should start with upper case and can contain CamelCase Naming convention:
+
+`public int MyField{ get => _MyField; set => _MyField = value; }`
+  
+A backing private field that is used in a property should have the same name but start with
+an underscore letter '_'.
+
+# Usage of this Keyword
+
+The **this** keyword should be used only in exceptional cases. For example, when it is necessary
+to distinguish **this** from **base**, and so forth.
+
+# Instanciating with 'is' and 'as' Operators
+
+## Sample for old Style
+if (_ActiveDocument is MiniUmlViewModel vm)
+{
+  return vm.DocumentMiniUML as MiniUML.Model.ViewModels.Document.AbstractDocumentViewModel;
+}
+
+## Sample for current Style
+
+if (_ActiveDocument is MiniUmlViewModel)
+{
+  MiniUmlViewModel vm = _ActiveDocument as MiniUmlViewModel;
+
+  // would be best to wrap a null if check here to ensure as was able to cast
+  return vm.DocumentMiniUML as MiniUML.Model.ViewModels.Document.AbstractDocumentViewModel;
+}
+
+More Details:
+https://github.com/Dirkster99/Edi/issues/22
