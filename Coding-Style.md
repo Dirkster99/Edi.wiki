@@ -1,3 +1,5 @@
+This page lists preferred coding in this project. These styles are no hard and solid rules but should generally be applied on new contributions to make the code readable for everyone interested.
+
 # General Restrictions
 
 A coding style is only acceptable, if it is applicable in .Net version 4.5.2 or earlier
@@ -59,3 +61,11 @@ if (_ActiveDocument is MiniUmlViewModel)
 ```
 
 More Details: https://github.com/Dirkster99/Edi/issues/22
+
+## Tabs and Spaces
+
+The following Visual Studio settings for Tabs & Spaces are preferred:
+-   Indenting: Smart
+-    Tab Size: 4
+- Indent Size: 4
+- Insert Spaces (checked)
