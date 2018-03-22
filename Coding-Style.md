@@ -39,7 +39,7 @@ an underscore letter '_'.
 The **this** keyword should be used only in exceptional cases. For example, when it is necessary
 to distinguish **this** from **base**, and so forth.
 
-# Instanciating with 'is' and 'as' Operators
+# <a name="isas">Instanciating with 'is' and 'as' Operators</a>
 
 ## Sample for old Style
 ```
