@@ -69,3 +69,19 @@ The following Visual Studio settings for Tabs & Spaces are preferred:
 -    Tab Size: 4
 - Indent Size: 4
 - Insert Spaces (checked)
+
+## Usage of using statements
+
+The using statements in this projects are generally used inside namespace *not* in front of
+a namespace. The recommended style is this:
+
+`namespace Edi.Apps.Behaviors`
+`{`
+  `using System.Windows.Input;`
+  `using System.Windows;`
+  
+  `public static class ActivatedCommand`
+  `{`
+  `}`
+`}`
+
