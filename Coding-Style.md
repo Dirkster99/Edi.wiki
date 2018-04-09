@@ -75,13 +75,16 @@ The following Visual Studio settings for Tabs & Spaces are preferred:
 The using statements in this projects are generally used inside namespace *not* in front of
 a namespace. The recommended style is this:
 
-`namespace Edi.Apps.Behaviors`
-`{`
-  `using System.Windows.Input;`
-  `using System.Windows;`
+```
+namespace Edi.Apps.Behaviors
+{
+  using System.Windows.Input;
+  using System.Windows;
   
-  `public static class ActivatedCommand`
-  `{`
-  `}`
-`}`
+  public static class ActivatedCommand
+  {
+  }
+}
+```
 
+formating code like this has advantages in larger projects like this.
