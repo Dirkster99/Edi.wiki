@@ -14,7 +14,7 @@ with future developments from the original repo at a later point in time.
 
 # Expression Bodied Syntax
 
-## Sample for old Style
+## Sample for Style up to C# Version 6
 ```
   public int MyField
   {
@@ -22,8 +22,10 @@ with future developments from the original repo at a later point in time.
     set { _MyField = value; }
   }
 ```
-## Sample for current Style
+## Sample for Style in C# Version 7 and later
 `public int MyField{ get => _MyField; set => _MyField = value; }`
+
+Please use the **C# Version 6.0 style** in this project.
   
 # Private Fields and Properties
 
