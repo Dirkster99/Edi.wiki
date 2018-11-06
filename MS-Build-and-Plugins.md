@@ -19,6 +19,21 @@ The file &quot;.build/Edi.targets&quot; consumes the resulting files from the Ed
 
 The project that defines the main executable ***Edi\Edi\Edi.csproj*** contains a:
 - `<Import Project="$(SolutionDir).build\Edi.targets" />` statement and
+```XML
+  <PropertyGroup>
+    <StartAction>Program</StartAction>
+    <StartProgram>$(SolutionDir)$(Configuration)\$(TargetFileName)</StartProgram>
+    <StartWorkingDirectory>$(SolutionDir)$(Configuration)</StartWorkingDirectory>
+  </PropertyGroup>
+  <Target Name="AfterBuild">
+    <ItemGroup>
+      <!-- Specify locally dependent binaries -->
+      <!-- EdiProjectFiles Include="$(SolutionDir)02_Libs\00_bin\Xceed.Wpf.AvalonDock\Xceed.Wpf.AvalonDock.Themes.Expression.dll" / -->
+    </ItemGroup>
+    <!-- Copy binaries not yet avalabile as nuget but as local binary only -->
+    <Copy SourceFiles="@(EdiProjectFiles)" DestinationFolder="$(TargetDir)" SkipUnchangedFiles="false" />
+  </Target>
+```
 
 - defines the variable: `<DeployApplication>true</DeployApplication>`
   
@@ -86,7 +101,7 @@ plugin into the existing run-time service infa-structure. Here is an example fro
 ***MEFLoadLog4NetTools*** class:
 
 **Class Decoration**:
-```
+```C#
 [ModuleExport(typeof(MEFLoadLog4NetTools))]
 public class MEFLoadLog4NetTools : IModule
 {
@@ -94,7 +109,7 @@ public class MEFLoadLog4NetTools : IModule
 
 **Constructor Decoration**:
 
-```
+```C#
 [ImportingConstructor]
 public MEFLoadLog4NetTools(IAvalonDockLayoutViewModel avLayout,
                            IToolWindowRegistry toolRegistry,
