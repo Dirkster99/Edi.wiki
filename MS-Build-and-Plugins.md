@@ -20,7 +20,7 @@ The file &quot;.build/Edi.targets&quot; consumes the resulting files from the Ed
 The project that defines the main executable ***Edi\Edi\Edi.csproj*** contains a:
 - `<Import Project="$(SolutionDir).build\Edi.targets" />` statement and
 
-- defines the variable: `<DeployApplication>true&lt;/DeployApplication>`
+- defines the variable: `<DeployApplication>true</DeployApplication>`
   
 The projects:
 - MiniUML\Plugins\src\MiniUML.Plugins.UmlClassDiagram\MiniUML.Plugins.UmlClassDiagram.csproj
