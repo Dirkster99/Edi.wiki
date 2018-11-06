@@ -18,7 +18,7 @@ The file &quot;.build/Edi.targets&quot; consumes the resulting files from the Ed
   This ***Edi.targets*** file is evaluated for a project (only), if there is a corresponding &lt;import ...> tag in a *.csproj file.
 
 The project that defines the main executable ***Edi\Edi\Edi.csproj*** contains a:
-- `<Import Project="$(SolutionDir).build\Edi.targets" />` statement and
+- `<Import Project="$(SolutionDir).build\Edi.targets" />` statement and the **PropertyGroup** and **Target **tag below the import statement copy the contents of these targets into the Debug/Release output folder.
 ```XML
   <PropertyGroup>
     <StartAction>Program</StartAction>
