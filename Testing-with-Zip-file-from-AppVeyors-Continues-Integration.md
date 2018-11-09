@@ -7,4 +7,6 @@ This page explains how you can download the zip file and use it such that it wil
 - [Download the package from here](https://ci.appveyor.com/project/Dirkster99/edi/build/artifacts)
 
 - Right click on the zip file and Select **Unblock** to ensure that all binaries contained within will be unblocked.
+![Unblock screenshot via Windows File Explorer Properties](https://raw.githubusercontent.com/Dirkster99/Docu/master/Edi/unblock_screenshot.png)
+
 - Unzip the file and execute **Edi.exe**
