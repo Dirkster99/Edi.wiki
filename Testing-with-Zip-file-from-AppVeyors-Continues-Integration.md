@@ -4,7 +4,7 @@ This GitHub project is linked to a continues integration service (CI). This CI s
 
 This page explains how you can download the zip file and use it such that it will work on Windows 7-10.
 
-Down the package from here:
+- [Download the package from here](https://ci.appveyor.com/project/Dirkster99/edi/build/artifacts)
 
 - Right click on the zip file and Select **Unblock** to ensure that all binaries contained within will be unblocked.
 - Unzip the file and execute **Edi.exe**
