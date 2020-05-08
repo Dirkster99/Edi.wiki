@@ -28,7 +28,7 @@ The project that defines the main executable ***Edi\Edi\Edi.csproj*** contains a
   <Target Name="AfterBuild">
     <ItemGroup>
       <!-- Specify locally dependent binaries -->
-      <!-- EdiProjectFiles Include="$(SolutionDir)02_Libs\00_bin\Xceed.Wpf.AvalonDock\Xceed.Wpf.AvalonDock.Themes.Expression.dll" / -->
+      <!-- EdiProjectFiles Include="$(SolutionDir)02_Libs\00_bin\AvalonDock\AvalonDock.Themes.Expression.dll" / -->
     </ItemGroup>
     <!-- Copy binaries not yet avalabile as nuget but as local binary only -->
     <Copy SourceFiles="@(EdiProjectFiles)" DestinationFolder="$(TargetDir)" SkipUnchangedFiles="false" />
